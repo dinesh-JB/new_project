@@ -1,1 +1,2 @@
-print("Hello, World!")
+def print():
+    print("This is a custom print function.")
